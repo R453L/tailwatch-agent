@@ -1,0 +1,41 @@
+Scouted CoinGecko trending Solana pools, riskiest first:
+Quantum Pepe (QEPE) on Solana: CAUTION, risk 34/100.
+Price $0.00028515527, 24h change -44.19%, reserve $33,218, 24h volume $2,497,762 (CoinGecko onchain).
+Holders 4014, top 10 hold 27.8%, GT Score 64/100 (CoinGecko token info).
+Onchain mint check via Solana RPC at slot 480121823: mint authority revoked, freeze authority revoked.
+  +15 Pool reserve is $33,218, thin for any real exit.
+  +8 24h volume is 75.2x reserve. Churn this high often means wash flow.
+  +5 GT Score is 64/100, middling.
+  +6 Price moved -44.2% in 24h. Long tail moves this size reverse fast.
+Exit check: a $1,000 position is 6.02% of the assumed quote side; estimated impact 5.68%, exit value about $943.
+Sources: 6 calls (keyless-geckoterminal mode). GeckoTerminal API (CoinGecko onchain): /networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL?include=top_pools; GeckoTerminal API (CoinGecko onchain): /networks/solana/tokens/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL/info; GeckoTerminal API (CoinGecko onchain): /simple/networks/solana/token_price/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL?include_24hr_price_change=true&include_24hr_vol=true&include_market_cap=true; Solana mainnet RPC: getAccountInfo; Solana mainnet RPC: getTokenSupply; Solana mainnet RPC: getSlot
+Partial data, errors:
+  Solana RPC getTokenLargestAccounts failed: HTTP Error 429: Too Many Requests
+Market and onchain data by CoinGecko API. Risk score and verdict are TailWatch's own.
+------------------------------------------------------------------------
+bob (bob) on Solana: CAUTION, risk 29/100.
+Price $0.00017301716, 24h change +664.85%, reserve $16,730, 24h volume $2,876,619 (CoinGecko onchain).
+Holders 2186, top 10 hold 29.7%, GT Score 69/100 (CoinGecko token info).
+Onchain mint check via Solana RPC at slot 480121749: mint authority revoked, freeze authority revoked.
+  +15 Pool reserve is $16,730, thin for any real exit.
+  +8 24h volume is 171.9x reserve. Churn this high often means wash flow.
+  +6 Price moved +664.8% in 24h. Long tail moves this size reverse fast.
+Exit check: a $1,000 position is 11.95% of the assumed quote side; estimated impact 10.68%, exit value about $893.
+Sources: 6 calls (keyless-geckoterminal mode). GeckoTerminal API (CoinGecko onchain): /networks/solana/tokens/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD?include=top_pools; GeckoTerminal API (CoinGecko onchain): /networks/solana/tokens/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD/info; GeckoTerminal API (CoinGecko onchain): /simple/networks/solana/token_price/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD?include_24hr_price_change=true&include_24hr_vol=true&include_market_cap=true; Solana mainnet RPC: getAccountInfo; Solana mainnet RPC: getTokenSupply; Solana mainnet RPC: getSlot
+Partial data, errors:
+  Solana RPC getTokenLargestAccounts failed: HTTP Error 429: Too Many Requests
+Market and onchain data by CoinGecko API. Risk score and verdict are TailWatch's own.
+------------------------------------------------------------------------
+TwoStrangers (TWO) on Solana: CAUTION, risk 25/100.
+Price $0.0012993213, 24h change +16.70%, reserve $62,270, 24h volume $4,716,906 (CoinGecko onchain).
+Holders 7480, top 10 hold 19.9%, GT Score 82/100 (CoinGecko token info).
+Onchain mint check via Solana RPC at slot 480121677: mint authority revoked, freeze authority revoked.
+  +7 Pool reserve is $62,270, workable only for small positions.
+  +8 24h volume is 75.7x reserve. Churn this high often means wash flow.
+  +10 FDV $1,245,987 is 20x the pool reserve. Paper valuation, thin real exit.
+Exit check: a $1,000 position is 3.21% of the assumed quote side; estimated impact 3.11%, exit value about $969.
+Sources: 6 calls (keyless-geckoterminal mode). GeckoTerminal API (CoinGecko onchain): /networks/solana/tokens/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump?include=top_pools; GeckoTerminal API (CoinGecko onchain): /networks/solana/tokens/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump/info; GeckoTerminal API (CoinGecko onchain): /simple/networks/solana/token_price/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump?include_24hr_price_change=true&include_24hr_vol=true&include_market_cap=true; Solana mainnet RPC: getAccountInfo; Solana mainnet RPC: getTokenSupply; Solana mainnet RPC: getSlot
+Partial data, errors:
+  Solana RPC getTokenLargestAccounts failed: HTTP Error 429: Too Many Requests
+Market and onchain data by CoinGecko API. Risk score and verdict are TailWatch's own.
+------------------------------------------------------------------------

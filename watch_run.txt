@@ -1,0 +1,8 @@
+[2026-12-11 07:40:48] scanned 1 tokens, 1 new alerts
+ALERT Bonk None -> RELATIVELY HEALTHY FOR LONG TAIL (risk 5/100)
+Bonk (Bonk) on Solana: RELATIVELY HEALTHY FOR LONG TAIL, risk 5/100.
+Price $1.8469413e-06, 24h change -3.49%, reserve $1,301,931, 24h volume $407,557 (CoinGecko onchain).
+Holders 1015527, top 10 hold 40.4%, GT Score 59/100 (CoinGecko token info).
+Onchain mint check via Solana RPC at slot 480121885: mint authority revoked, freeze authority revoked.
+  +5 GT Score is 59/100, middling.
+Exit check: a $1,000 position is 0.15% of the assumed quote side; estimated impact 0.15%, exit value about $998.

@@ -1,0 +1,45 @@
+Bonk (Bonk) on Solana: RELATIVELY HEALTHY FOR LONG TAIL, risk 5/100.
+Price $1.8467172e-06, 24h change -3.50%, reserve $1,302,334, 24h volume $407,778 (CoinGecko onchain).
+Holders 1015527, top 10 hold 40.4%, GT Score 59/100 (CoinGecko token info).
+Onchain mint check via Solana RPC at slot 480121429: mint authority revoked, freeze authority revoked.
+  +5 GT Score is 59/100, middling.
+Exit check: a $1,000 position is 0.15% of the assumed quote side; estimated impact 0.15%, exit value about $998.
+Sources: 6 calls (keyless-geckoterminal mode). GeckoTerminal API (CoinGecko onchain): /networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263?include=top_pools; GeckoTerminal API (CoinGecko onchain): /networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info; GeckoTerminal API (CoinGecko onchain): /simple/networks/solana/token_price/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263?include_24hr_price_change=true&include_24hr_vol=true&include_market_cap=true; Solana mainnet RPC: getAccountInfo; Solana mainnet RPC: getTokenSupply; Solana mainnet RPC: getSlot
+Partial data, errors:
+  Solana RPC getTokenLargestAccounts failed: HTTP Error 308: Permanent Redirect
+Market and onchain data by CoinGecko API. Risk score and verdict are TailWatch's own.
+------------------------------------------------------------------------
+dogwifhat ($WIF) on Solana: RELATIVELY HEALTHY FOR LONG TAIL, risk 0/100.
+Price $0.11454086, 24h change -3.80%, reserve $2,312,864, 24h volume $400,368 (CoinGecko onchain).
+Holders 264956, top 10 hold 44.9%, GT Score 78/100 (CoinGecko token info).
+Onchain mint check via Solana RPC at slot 480121480: mint authority revoked, freeze authority revoked.
+Exit check: a $1,000 position is 0.09% of the assumed quote side; estimated impact 0.09%, exit value about $999.
+No rubric flags fired. Still long tail: size accordingly.
+Sources: 6 calls (keyless-geckoterminal mode). GeckoTerminal API (CoinGecko onchain): /networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm?include=top_pools; GeckoTerminal API (CoinGecko onchain): /networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/info; GeckoTerminal API (CoinGecko onchain): /simple/networks/solana/token_price/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm?include_24hr_price_change=true&include_24hr_vol=true&include_market_cap=true; Solana mainnet RPC: getAccountInfo; Solana mainnet RPC: getTokenSupply; Solana mainnet RPC: getSlot
+Partial data, errors:
+  Solana RPC getTokenLargestAccounts failed: HTTP Error 308: Permanent Redirect
+Market and onchain data by CoinGecko API. Risk score and verdict are TailWatch's own.
+------------------------------------------------------------------------
+USD Coin (USDC) on Solana: CAUTION, risk 32/100.
+Price $0.99859028, 24h change -0.26%, reserve $286,721,059, 24h volume $524,496,790 (CoinGecko onchain).
+Holders 9646471, top 10 hold 41.1%, GT Score 79/100 (CoinGecko token info).
+Onchain mint check via Solana RPC at slot 480121530: mint authority LIVE, freeze authority LIVE.
+  +18 Mint authority is still live onchain. Supply can be inflated by its holder.
+  +14 Freeze authority is still live onchain. Token accounts can be frozen.
+Exit check: a $1,000 position is 0.0% of the assumed quote side; estimated impact 0.0%, exit value about $1,000.
+Sources: 6 calls (keyless-geckoterminal mode). GeckoTerminal API (CoinGecko onchain): /networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include=top_pools; GeckoTerminal API (CoinGecko onchain): /networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/info; GeckoTerminal API (CoinGecko onchain): /simple/networks/solana/token_price/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_24hr_price_change=true&include_24hr_vol=true&include_market_cap=true; Solana mainnet RPC: getAccountInfo; Solana mainnet RPC: getTokenSupply; Solana mainnet RPC: getSlot
+Partial data, errors:
+  Solana RPC getTokenLargestAccounts failed: HTTP Error 308: Permanent Redirect
+Market and onchain data by CoinGecko API. Risk score and verdict are TailWatch's own.
+------------------------------------------------------------------------
+Jupiter (JUP) on Solana: RELATIVELY HEALTHY FOR LONG TAIL, risk 8/100.
+Price $0.1910192, 24h change -7.87%, reserve $3,123,096, 24h volume $2,530,562 (CoinGecko onchain).
+Holders 824519, top 10 hold 64.7%, GT Score 90/100 (CoinGecko token info).
+Onchain mint check via Solana RPC at slot 480121583: mint authority revoked, freeze authority revoked.
+  +8 Top 10 holders control 64.7% of supply (CoinGecko holder data).
+Exit check: a $1,000 position is 0.06% of the assumed quote side; estimated impact 0.06%, exit value about $999.
+Sources: 6 calls (keyless-geckoterminal mode). GeckoTerminal API (CoinGecko onchain): /networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN?include=top_pools; GeckoTerminal API (CoinGecko onchain): /networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/info; GeckoTerminal API (CoinGecko onchain): /simple/networks/solana/token_price/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN?include_24hr_price_change=true&include_24hr_vol=true&include_market_cap=true; Solana mainnet RPC: getAccountInfo; Solana mainnet RPC: getTokenSupply; Solana mainnet RPC: getSlot
+Partial data, errors:
+  Solana RPC getTokenLargestAccounts failed: HTTP Error 308: Permanent Redirect
+Market and onchain data by CoinGecko API. Risk score and verdict are TailWatch's own.
+------------------------------------------------------------------------
